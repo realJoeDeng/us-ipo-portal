@@ -2,7 +2,112 @@
 @media(max-width:850px){.usr-login{grid-template-columns:1fr;grid-template-rows:205px 1fr}.usr-intro{padding:28px}.usr-intro .usr-brand{font-size:19px}.usr-headline{margin-top:38px}.usr-headline p,.usr-foot{display:none}.usr-headline h1{font-size:30px;line-height:1.15}.usr-city{left:35%;width:82%;opacity:.6}.usr-formside{padding:40px 26px 50px;align-items:flex-start}.usr-formside .usr-locale{top:-177px;right:19px}.usr-form .overline{display:none}.usr-form h2{margin-top:0;font-size:27px}.usr-form p{margin-bottom:23px}.usr-bar>div{padding:0 16px}.usr-tools{gap:10px}.usr-user span,.usr-user svg{display:none}.usr-signout{padding-left:10px}.usr-brand{font-size:17px;gap:7px}.usr-brand svg{width:24px}.usr-bar .usr-locale button{padding:4px 7px}}
 @media(max-width:580px){.usr-bar .usr-user{display:none}.usr-bar>div{padding:0 12px}.usr-login .usr-brand{max-width:62%;font-size:17px}.usr-locale button{padding:5px 8px}.usr-tools{gap:7px}.usr-signout{padding-left:7px;font-size:13px}.usr-brand{font-size:16px}}
 .usr-form .usr-health:not(:empty){margin:14px 0 0;padding:10px 12px;color:#8a3512;background:#fff4e6;border-radius:8px;font-size:14px;line-height:1.5}
-.usr-form .usr-back{font-size:14px;color:#2457db;padding:8px 0;font-weight:600}
-.usr-form .usr-back:hover{text-decoration:underline}
-.usr-form input[readonly]{background:#f4f7fb}
-@media(max-width:440px){.usr-bar{height:auto}.usr-bar>div{flex-wrap:wrap;gap:10px;padding:10px 14px}.usr-tools{margin-left:auto}}
+
+.usr-form [role=alert].usr-success{color:#147159}
+.usr-bar{height:auto}
+.usr-bar>div{min-height:72px;gap:18px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.usr-tools{gap:16px;margin-left:auto}
+.usr-identity{display:grid;gap:5px;margin-right:auto}
+.usr-who{display:flex;align-items:center;gap:7px;font-size:14px}
+.usr-who strong{max-width:21ch;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.usr-role,.usr-tier,.usr-plan{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;line-height:1.35;border-radius:6px}
+.usr-role{color:#d4e2ff;background:#2a4066}
+.usr-tier{color:#9bf3e6;background:#17434f}
+.usr-limit{color:#bccde8;font-size:12px}
+.usr-nav,.usr-signout{font-size:14px;white-space:nowrap}
+.usr-nav{border-radius:7px;padding:8px 4px;color:#eaf1ff}
+.usr-nav:hover,.usr-nav:focus-visible{background:#2b446f;color:white}
+body:has(.usr-panel[open]){overflow:hidden}
+dialog.usr-panel{width:min(520px,calc(100% - 32px));border:none;border-radius:18px;color:#152848;background:white;padding:0;max-height:calc(100dvh - 42px);overflow:auto;overscroll-behavior:contain;box-shadow:0 18px 70px #0c1e4352}
+dialog.usr-panel::backdrop{background:#081b3cac;backdrop-filter:blur(3px)}
+dialog.usr-panel.usr-directory{width:min(1024px,calc(100% - 32px))}
+.usr-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;border-bottom:1px solid #e2e9f4;padding:26px 30px 22px;background:linear-gradient(120deg,#f5f9ff 15%,#eff5fe 94%)}
+.usr-label{font-size:11px;font-weight:700;letter-spacing:.16em;color:#2b57be}
+.usr-panel h2{font-size:25px;letter-spacing:-.02em;font-weight:650;line-height:1.3;margin:8px 0 5px}
+.usr-panel p{font-size:14px;color:#536786;line-height:1.6;margin:0}
+.usr-panel-body{padding:22px 30px 28px}
+.usr-panel [hidden]{display:none!important}
+.usr-panel button{font-weight:600;line-height:1.3}
+.usr-panel button:disabled{opacity:.6;cursor:wait}
+.usr-close{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border-radius:50%;border:1px solid #d9e2f2;color:#465c82;background:white;font-size:20px}
+.usr-neutral,.usr-primary{min-height:40px;border-radius:8px;padding:9px 14px;font-size:14px;white-space:nowrap}
+.usr-neutral{background:white;color:#375276;border:1px solid #d6e0ed}
+.usr-primary{color:white;background:#2458d9}
+.usr-primary:hover{background:#1643bf}
+.usr-close:hover,.usr-neutral:hover{color:#14469e;background:#f2f6ff;border-color:#a3bfec}
+.usr-panel .usr-notice{color:#155d4b;background:#e5f8f1;border-radius:8px;padding:12px 16px;margin-bottom:15px;overflow-wrap:anywhere}
+.usr-list-tools,.usr-editor-actions,.usr-password-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.usr-list-tools{margin-bottom:16px}
+.usr-count{color:#566c8b;font-size:13px;margin-right:auto}
+.usr-panel input,.usr-panel select{height:42px;border:1px solid #c8d5e7;border-radius:8px;padding:0 12px;background:white;width:100%;font-size:15px;font-weight:400;color:#172c50}
+.usr-panel input:focus,.usr-panel select:focus{outline:2px solid #b2ccff;border-color:#3569db;outline-offset:1px}
+.usr-panel input[readonly],.usr-panel select:disabled{background:#f1f5fb;color:#576b85;opacity:1}
+.usr-panel #usr-find{max-width:280px}
+.usr-table{border-radius:12px;border:1px solid #e0e7f2;overflow:auto;max-height:min(52vh,570px)}
+.usr-table table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;text-align:left;font-size:14px}
+.usr-table thead th{position:sticky;top:0;z-index:1;background:#f4f7fc;color:#536886;font-size:13px;font-weight:550}
+.usr-table th,.usr-table td{padding:13px 15px}
+.usr-table tbody th{font-weight:620}
+.usr-table tbody tr+tr>*{border-top:1px solid #edf1f7}
+.usr-table tbody tr:hover{background:#f8fbff}
+.usr-monogram{display:inline-grid;place-items:center;font-size:12px;width:27px;height:27px;background:#ecf2fc;color:#38588c;border-radius:50%;margin-right:10px}
+.usr-free{color:#506789;background:#edf2f9}
+.usr-plus{color:#2152b0;background:#e5efff}
+.usr-pro{color:#5b3ca9;background:#efeafe}
+.usr-state{font-size:13px;color:#68768d}
+.usr-state:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#99a8bf;margin-right:7px;vertical-align:1px}
+.usr-state.is-enabled{color:#14705a}
+.usr-state.is-enabled:before{background:#18a283}
+.usr-created,.usr-protected{font-size:13px;color:#576d8a}
+.usr-protected{display:inline-flex;align-items:center;gap:6px}
+.usr-row-actions button,.usr-password-tools button{color:#2154c2;font-size:13px;padding:6px 0}
+.usr-row-actions button+button{margin-left:16px}
+.usr-row-actions button:hover,.usr-password-tools button:hover{text-decoration:underline}
+.usr-empty{text-align:center;padding:38px 10px;color:#5b6f8e;font-size:14px}
+.usr-editor{display:grid;gap:17px}
+.usr-editor label{display:grid;gap:7px;min-width:0;font-size:14px;font-weight:580}
+.usr-editor small,.usr-editor .usr-plan-hint{font-size:13px;font-weight:400;color:#586d8b;line-height:1.5}
+.usr-editor .usr-plan-hint{margin-top:-11px}
+.usr-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.usr-password-tools{justify-content:space-between;margin-top:-13px;margin-bottom:-7px}
+.usr-editor-actions{border-top:1px solid #e3eaf4;padding-top:18px;justify-content:flex-end}
+.usr-panel [role=alert]{font-size:14px;line-height:1.6;color:#a92c2a}
+.usr-panel [role=alert]:empty{display:none}
+@media(max-width:980px){
+ .usr-bar>div{gap:10px 18px}
+ .usr-tools{gap:11px}
+ .usr-who strong{max-width:15ch}
+ .usr-nav,.usr-signout{font-size:13px}
+}
+@media(max-width:760px){
+ .usr-bar>div{padding:12px 16px}
+ .usr-tools{width:100%;justify-content:flex-end;flex-wrap:wrap}
+ .usr-tools .usr-locale{margin-right:auto}
+ .usr-identity{margin-left:auto;margin-right:0;justify-items:end}
+ .usr-panel #usr-find{max-width:100%}
+ .usr-panel-head{padding:21px 20px 17px}
+ .usr-panel-body{padding:17px 20px 22px}
+ .usr-panel h2{font-size:22px}
+ .usr-table table,.usr-table tbody{display:block;white-space:normal}
+ .usr-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .usr-table tbody tr{display:flex;flex-wrap:wrap;gap:9px 14px;align-items:center;padding:15px}
+ .usr-table tbody tr+tr{border-top:1px solid #e5ebf5}
+ .usr-table tbody tr+tr>*{border:0}
+ .usr-table tbody th,.usr-table td{padding:0}
+ .usr-table tbody th{width:100%;overflow-wrap:anywhere}
+ .usr-row-actions{width:100%;display:flex;justify-content:flex-end}
+ .usr-panel input,.usr-panel select{font-size:16px}
+}
+@media(max-width:520px){
+ .usr-identity{flex:1 1 100%;justify-items:start;order:2}
+ .usr-tools{gap:6px;justify-content:flex-start}
+ .usr-tools .usr-locale{margin-right:4px}
+ .usr-who strong{max-width:18ch}
+ .usr-signout{padding-left:6px}
+ .usr-nav,.usr-signout{padding-top:9px;padding-bottom:9px}
+ dialog.usr-panel,dialog.usr-panel.usr-directory{width:calc(100% - 18px);max-height:calc(100dvh - 24px);border-radius:14px}
+ .usr-list-tools{gap:8px}
+ .usr-neutral,.usr-primary{font-size:13px;padding:9px 11px}
+ .usr-editor{gap:14px}
+ .usr-panel-body,.usr-panel-head{padding-left:16px;padding-right:16px}
+}
